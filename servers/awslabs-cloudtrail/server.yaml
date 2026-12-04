@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/3299148?v=4
 source:
   project: https://github.com/awslabs/mcp
-  commit: 636aca8e109b5559006044f035bb89c16e9e5410
+  commit: 743069fa27758c7238a0cfbb39d9a5040165b80c
   directory: src/cloudtrail-mcp-server
 config:
   description: Configure AWS credentials for CloudTrail access
